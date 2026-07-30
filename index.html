@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top">
+        <h1>📚 Flashcard Quiz</h1>
+        <div id="cardCount">Card 1 / 5</div>
+    </div>
+
+    <div class="question-box">
+
+        <h3>Question</h3>
+
+        <h2 id="question">What is Python?</h2>
+
+        <hr>
+
+        <h3 id="answerTitle" style="display:none;">Answer</h3>
+
+        <p id="answer" style="display:none;">
+            Python is a programming language.
+        </p>
+
+    </div>
+
+    <div class="nav-buttons">
+
+        <button id="prevBtn">⬅ Previous</button>
+
+        <button id="showBtn">👁 Reveal Answer</button>
+
+        <button id="nextBtn">Next ➡</button>
+
+    </div>
+
+    <div class="form-box">
+
+        <h2>✨ Manage Flashcards</h2>
+
+        <input
+        id="newQuestion"
+        type="text"
+        placeholder="Enter Question">
+
+        <input
+        id="newAnswer"
+        type="text"
+        placeholder="Enter Answer">
+
+        <div class="action-buttons">
+
+            <button id="addBtn">➕ Add</button>
+
+            <button id="editBtn">✏ Edit</button>
+
+            <button id="deleteBtn">🗑 Delete</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
